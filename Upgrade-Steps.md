@@ -1,7 +1,7 @@
 FT-PrimeNG is a forked version of the primeng dist version.
 
 ## Steps followed to add `datatable` to v8.
-1. Picked [datatable.js](https://github.com/FastTrack360/ft-primeng/blob/master/datatable.js) and [datatable.d.ts](https://github.com/FastTrack360/ft-primeng/blob/master/datatable.d.ts) from version [7.1.3](https://github.com/primefaces/primeng/releases/tag/7.1.3) dist version(`node_modules` directory and not from the source).
+1. Picked [datatable.js](https://github.com/FastTrack360/ft-primeng/blob/master/datatable.js) and [datatable.d.ts](https://github.com/FastTrack360/ft-primeng/blob/master/datatable.d.ts) from version [7.1.3](https://github.com/primefaces/primeng/releases/tag/7.1.3) dist version(`node_modules` directory and not from the repo source).
 
 2. Add the datatable components inside the [`components directory`](https://github.com/FastTrack360/ft-primeng/tree/master/components).
 
